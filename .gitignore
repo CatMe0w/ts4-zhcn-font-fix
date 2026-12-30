@@ -1,0 +1,7 @@
+/fonts/*
+!/fonts/.gitkeep
+/dist/
+*.package
+*.gfx
+.venv/
+__pycache__/

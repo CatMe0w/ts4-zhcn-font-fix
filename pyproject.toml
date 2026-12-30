@@ -1,0 +1,10 @@
+[project]
+name = "ts4-zhcn-font-fix"
+version = "1.0.0"
+description = "《模拟人生4》简体中文字体修正"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = ["fonttools", "skia-pathops"]
+
+[tool.uv]
+package = false
